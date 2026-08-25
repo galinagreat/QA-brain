@@ -1,0 +1,5 @@
+# MHTML archives are MIME documents. RFC 2045/2046 require CRLF line endings for
+# headers and boundary delimiters, and browsers refuse to render archives that use
+# bare LF. Without this rule the files render only where core.autocrlf happens to
+# convert them on checkout (Windows) and break everywhere else.
+*.mhtml text eol=crlf
